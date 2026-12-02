@@ -1,0 +1,6 @@
+C001,Chocolate Delight,Chocolate,350.0
+C002,Vanilla Dream,Vanilla,300.0
+C003,Stawberry cake ,Stawberry,500.0
+C004 ,Vanilla Choc ,Vanilla,550.0
+C005,Chocolate Choc,Chocolate,600.0
+C006,Chocolate Chips Cake,Chocolate,700.0

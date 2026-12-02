@@ -1,0 +1,24 @@
+
+# Build output
+/build/
+/dist/
+*.class
+
+# NetBeans private settings
+/nbproject/private/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
